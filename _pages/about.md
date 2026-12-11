@@ -17,7 +17,7 @@ subtitle: <a href="https://www.fordham.edu/">Fordham University</a>, New York, N
 
 profile:
   align: right
-  image: yingmao-min.jpg
+  image: yingmao-min.png
 
 
 news: true # includes a list of news items
